@@ -1,3 +1,1 @@
-Welcome to the haeinsa wiki!
-
-##Test Attack
+Please don't deface other people's wikis. 
